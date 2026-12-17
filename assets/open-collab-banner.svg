@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 185" width="880" height="185">
+  <defs>
+    <linearGradient id="cbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="100%" stop-color="#140c24"/>
+    </linearGradient>
+    <linearGradient id="b1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="b2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f43f5e"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="b3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <style>
+      .t { font-family: 'Segoe UI', system-ui, sans-serif; font-weight: 800; font-size: 14px; fill: #f8fafc; letter-spacing: 0.6px; }
+      .s { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 12px; fill: #cbd5e1; }
+      .tag { font-family: 'Fira Code', Consolas, monospace; font-size: 10.5px; font-weight: 700; }
+      @keyframes floatY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+      @keyframes ping { 0% { r: 6; opacity: 0.9; } 100% { r: 18; opacity: 0; } }
+      @keyframes heartbeat { 0%, 100% { transform: scale(1); } 25% { transform: scale(1.14); } 50% { transform: scale(1); } 75% { transform: scale(1.1); } }
+      @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      .f1 { animation: floatY 3.6s ease-in-out infinite; }
+      .f2 { animation: floatY 3.6s ease-in-out 0.6s infinite; }
+      .f3 { animation: floatY 3.6s ease-in-out 1.2s infinite; }
+      .ringPing { animation: ping 2.2s ease-out infinite; }
+      .heart { transform-origin: 344px 48px; animation: heartbeat 2.4s ease-in-out infinite; }
+      .orbit { transform-origin: 634px 48px; animation: spinSlow 9s linear infinite; }
+    </style>
+  </defs>
+
+  <!-- Card 1: Investors & Partners -->
+  <g class="f1">
+    <rect x="8" y="10" width="276" height="165" rx="14" fill="url(#cbg)" stroke="url(#b1)" stroke-width="1.8"/>
+    <circle cx="44" cy="48" r="6" fill="none" stroke="#38bdf8" stroke-width="2" class="ringPing"/>
+    <circle cx="44" cy="48" r="6" fill="#7c3aed"/>
+    <text x="68" y="45" class="tag" fill="#38bdf8">OPEN FOR PARTNERSHIP</text>
+    <text x="68" y="63" class="t">Investors &amp; Ventures</text>
+    <text x="26" y="96" class="s">Open to angel investors &amp; strategic</text>
+    <text x="26" y="114" class="s">partners backing scalable software</text>
+    <text x="26" y="132" class="s">products at BDY Software Company.</text>
+    <rect x="26" y="146" width="142" height="18" rx="9" fill="#7c3aed" fill-opacity="0.22" stroke="#7c3aed" stroke-opacity="0.6"/>
+    <text x="97" y="159" text-anchor="middle" class="tag" fill="#c4b5fd">LET'S TALK GROWTH</text>
+  </g>
+
+  <!-- Card 2: Support & Sponsorship -->
+  <g class="f2">
+    <rect x="302" y="10" width="276" height="165" rx="14" fill="url(#cbg)" stroke="url(#b2)" stroke-width="1.8"/>
+    <path class="heart" d="M344 56 C344 56 332 48.5 332 42 C332 38.2 335 35.5 338.5 35.5 C341 35.5 343 37 344 39 C345 37 347 35.5 349.5 35.5 C353 35.5 356 38.2 356 42 C356 48.5 344 56 344 56 Z" fill="#f43f5e"/>
+    <text x="368" y="45" class="tag" fill="#fb7185">COMMUNITY SUPPORT</text>
+    <text x="368" y="63" class="t">Sponsor Our Builds</text>
+    <text x="320" y="96" class="s">Voluntary support helps cover server</text>
+    <text x="320" y="114" class="s">hosting, R&amp;D, and new open-source</text>
+    <text x="320" y="132" class="s">releases — always deeply appreciated.</text>
+    <rect x="320" y="146" width="152" height="18" rx="9" fill="#f43f5e" fill-opacity="0.22" stroke="#f43f5e" stroke-opacity="0.6"/>
+    <text x="396" y="159" text-anchor="middle" class="tag" fill="#fda4af">SPONSOR / DONATE</text>
+  </g>
+
+  <!-- Card 3: Open-Source Contributors -->
+  <g class="f3">
+    <rect x="596" y="10" width="276" height="165" rx="14" fill="url(#cbg)" stroke="url(#b3)" stroke-width="1.8"/>
+    <g class="orbit">
+      <circle cx="634" cy="48" r="14" fill="none" stroke="#10b981" stroke-width="1.4" stroke-dasharray="6 4"/>
+      <circle cx="648" cy="48" r="3.5" fill="#38bdf8"/>
+    </g>
+    <circle cx="634" cy="48" r="5" fill="#10b981"/>
+    <text x="662" y="45" class="tag" fill="#34d399">CONTRIBUTE WITH US</text>
+    <text x="662" y="63" class="t">Open-Source Welcome</text>
+    <text x="614" y="96" class="s">Issues, PRs, code reviews &amp; creative</text>
+    <text x="614" y="114" class="s">ideas are warmly welcomed across</text>
+    <text x="614" y="132" class="s">all our public repositories.</text>
+    <rect x="614" y="146" width="154" height="18" rx="9" fill="#10b981" fill-opacity="0.22" stroke="#10b981" stroke-opacity="0.6"/>
+    <text x="691" y="159" text-anchor="middle" class="tag" fill="#6ee7b7">PRs &amp; IDEAS WELCOME</text>
+  </g>
+</svg>

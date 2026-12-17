@@ -8,13 +8,13 @@
   <img src="https://img.shields.io/badge/Previous_GitHub_Account-wvwt9I0Jgh-e11d48?style=for-the-badge&logo=github&logoColor=white" alt="Previous GitHub Account" />
 </a>
 <img src="https://komarev.com/ghpvc/?username=wvwt9I0J&label=PROFILE+VIEWS&color=7c3aed&style=for-the-badge" alt="Profile Views" />
-<a href="https://github.com/wvwt9I0J?tab=repositories">
-  <img src="https://img.shields.io/badge/Status-Building_%26_Shipping-10b981?style=for-the-badge&logo=rocket&logoColor=white" alt="Status" />
+<a href="https://bdy-company-10-jnt006wji-bdy4.vercel.app/">
+  <img src="https://img.shields.io/badge/BDY_Software_Company-Live_Site-10b981?style=for-the-badge&logo=vercel&logoColor=white" alt="BDY Software Company Website" />
 </a>
 
 <br/><br/>
 
-> **Migrated Profile:** Looking for my previous GitHub archive and older contributions? Check out my old account at **[github.com/wvwt9I0Jgh](https://github.com/wvwt9I0Jgh)**.
+> **Migrated Profile:** Looking for my previous GitHub archive and older contributions? Visit my previous account at **[github.com/wvwt9I0Jgh](https://github.com/wvwt9I0Jgh)**.
 
 <!-- Animated Typing SVG -->
 <a href="https://github.com/wvwt9I0J">
@@ -46,18 +46,10 @@
 
 - 🔭 **Software Developer** at **[BDY Software Company](https://bdy-company-10-jnt006wji-bdy4.vercel.app/)**, crafting full-stack web applications, computer vision tools, automation pipelines, and embedded solutions.
 - 🌐 Passionate about **network infrastructure (Cisco)**, **Linux/Windows environments**, and bridging software with hardware (**Arduino**).
-- 🧭 Previously active at **[github.com/wvwt9I0Jgh](https://github.com/wvwt9I0Jgh)** — all key projects have been migrated and upgraded here on **`wvwt9I0J`**.
+- 🧭 Previously active at **[github.com/wvwt9I0Jgh](https://github.com/wvwt9I0Jgh)** — key projects have been migrated and upgraded here on **`wvwt9I0J`**.
 - 🌐 Website: **[bdy-company-10-jnt006wji-bdy4.vercel.app](https://bdy-company-10-jnt006wji-bdy4.vercel.app/)**
 - 📍 Based in **Istanbul, Turkey**
 - 📫 Reach me at **[atakan0909xxnxx@gmail.com](mailto:atakan0909xxnxx@gmail.com)**
-
-## 🤝 Partnerships, Support & Open-Source Collaboration
-
-At **BDY Software Company**, we are dedicated to building meaningful software products and contributing useful tools back to the developer community.
-
-- 💼 **Open to Investors & Strategic Partners:** We are actively exploring new opportunities and welcome conversations with angel investors, mentors, and partners who share our vision for scalable, high-impact software products. Feel free to reach out via email or visit our website to connect.
-- 💜 **Supporting Our Work:** Maintaining open-source tools, servers, and new experiments takes time and resources. If you find value in our projects and would like to support our continued development through sponsorship or a voluntary contribution, we deeply appreciate every gesture of support — never expected, always gratefully received.
-- 🧩 **Open-Source Contributors Welcome:** Our open-source repositories thrive on community ideas and collaboration. Whether you'd like to report an issue, suggest improvements, refine documentation, or submit a pull request, developers and designers of all experience levels are warmly invited to join in and build with us.
 
 <div align="center">
 
@@ -73,9 +65,29 @@ At **BDY Software Company**, we are dedicated to building meaningful software pr
 
 <img src="./assets/neon-divider.svg" width="100%" alt="divider" />
 
-## 💻 Tech Stack
+## 🤝 Partnerships, Support & Open-Source Collaboration
 
 <div align="center">
+  <img src="./assets/open-collab-banner.svg" width="880" alt="Partnerships, Sponsorship and Open-Source Collaboration" />
+</div>
+
+<br/>
+
+At **BDY Software Company**, we are dedicated to building meaningful software products and contributing useful tools back to the developer community.
+
+- 💼 **Open to Investors & Strategic Partners:** We are actively exploring new opportunities and welcome conversations with angel investors, mentors, and partners who share our vision for scalable, high-impact software products. Feel free to reach out via email or visit our website to connect.
+- 💜 **Supporting Our Work:** Maintaining open-source tools, servers, and new experiments takes time and resources. If you find value in our projects and would like to support our continued development through sponsorship or a voluntary contribution, we deeply appreciate every gesture of support — never expected, always gratefully received.
+- 🧩 **Open-Source Contributors Welcome:** Our open-source repositories thrive on community ideas and collaboration. Whether you'd like to report an issue, suggest improvements, refine documentation, or submit a pull request, developers and designers of all experience levels are warmly invited to join in and build with us.
+
+<img src="./assets/neon-divider.svg" width="100%" alt="divider" />
+
+## 💻 Tech Stack & Live Focus
+
+<div align="center">
+
+<img src="./assets/tech-radar.svg" width="880" alt="Engineering Focus Telemetry Radar" />
+
+<br/><br/>
 
 <img src="https://skillicons.dev/icons?i=py,cs,java,js,php,html,css,django,nodejs,nextjs&theme=dark" alt="Languages and Frameworks" />
 <br/>
@@ -104,7 +116,7 @@ At **BDY Software Company**, we are dedicated to building meaningful software pr
 | Project | Description | Stack |
 | :--- | :--- | :--- |
 | **[silius_v1](https://github.com/wvwt9I0J/silius_v1)** | Mobile-first community event ("vibe") platform with QR check-in, CMS & admin dashboard | `React` `TypeScript` `Supabase` `Docker` |
-| **[BDY-company-web](https://github.com/wvwt9I0J/BDY-company-web)** | Official single-page corporate website and digital portfolio for BDY Software | `Web` `Frontend` `Responsive UI` |
+| **[BDY-company-web](https://github.com/wvwt9I0J/BDY-company-web)** | Official single-page corporate website and digital portfolio for BDY Software Company | `Web` `Frontend` `Responsive UI` |
 | **[license_plate_reading_py](https://github.com/wvwt9I0J/license_plate_reading_py)** | Real-time webcam Automatic Number Plate Recognition (ANPR) with JSON logging | `Python` `OpenCV` `Tesseract OCR` |
 | **[opencv_keybord](https://github.com/wvwt9I0J/opencv_keybord)** | Touchless air-typing virtual keyboard powered by real-time hand landmark tracking | `Python` `OpenCV` `cvzone` `pynput` |
 | **[token-web-site](https://github.com/wvwt9I0J/token-web-site)** | Interactive AKM meme token web portal with Express.js mock wallet backend | `HTML/CSS/JS` `Node.js` `Express` |
@@ -114,7 +126,7 @@ At **BDY Software Company**, we are dedicated to building meaningful software pr
 
 <img src="./assets/neon-divider.svg" width="100%" alt="divider" />
 
-## 🐍 Contribution Snake
+## 🐍 Live Contribution Snake
 
 <div align="center">
   <picture>
@@ -126,19 +138,29 @@ At **BDY Software Company**, we are dedicated to building meaningful software pr
 
 <img src="./assets/neon-divider.svg" width="100%" alt="divider" />
 
-## 📊 GitHub Analytics
+## 📊 GitHub Analytics & Activity Telemetry
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=wvwt9I0J&theme=tokyonight" width="92%" alt="GitHub Profile Summary" />
+<!-- Full Contribution Curve -->
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=wvwt9I0J&theme=tokyonight" width="94%" alt="GitHub Profile Details" />
 
 <br/><br/>
 
+<!-- Coding Rhythm & Language Breakdown (UTC+3 Istanbul) -->
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=wvwt9I0J&theme=tokyonight&utcOffset=3" height="175" alt="Productive Time UTC+3" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=wvwt9I0J&theme=tokyonight" height="175" alt="Repos per Language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=wvwt9I0J&theme=tokyonight" height="175" alt="Most Commit Language" />
+
+<br/><br/>
+
+<!-- Core Stats & Top Languages -->
 <img src="https://github-readme-stats.vercel.app/api?username=wvwt9I0J&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&title_color=f43f5e&icon_color=a78bfa" height="175" alt="GitHub Stats" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wvwt9I0J&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&title_color=f43f5e" height="175" alt="Top Languages" />
 
 <br/><br/>
 
+<!-- Streak Stats -->
 <img src="https://streak-stats.demolab.com?user=wvwt9I0J&theme=tokyonight&hide_border=true&ring=f43f5e&fire=f43f5e&currStreakLabel=a78bfa" alt="GitHub Streak Stats" />
 
 <br/><br/>
@@ -149,13 +171,35 @@ At **BDY Software Company**, we are dedicated to building meaningful software pr
 
 <br/><br/>
 
-### ✍️ Dev Quote
+### ✍️ Random Dev Quote
 
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
+
+</div>
+
+<img src="./assets/neon-divider.svg" width="100%" alt="divider" />
+
+<div align="center">
+
+<!-- Animated Cyber Equalizer & Status Telemetry Card -->
+<img src="./assets/footer-telemetry.svg" width="880" alt="BDY Software Company Telemetry Banner" />
+
+<br/><br/>
+
+<!-- Animated Bottom Typing CTA -->
+<a href="mailto:atakan0909xxnxx@gmail.com">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&repeat=true&width=760&height=45&lines=Interested+in+investing+or+partnering+with+BDY+Software+Company%3F;Enjoy+our+open-source+work%3F+Drop+a+%E2%AD%90+or+open+a+Pull+Request!;Let's+build+something+extraordinary+together+%F0%9F%9A%80" alt="Bottom CTA Typing" />
+</a>
+
+<br/>
+
+[![Get in Touch](https://img.shields.io/badge/Partner_or_Invest-Email_Us-7c3aed?style=for-the-badge&logo=gmail&logoColor=white)](mailto:atakan0909xxnxx@gmail.com)
+[![Visit BDY Software](https://img.shields.io/badge/Explore-BDY_Software_Company-e11d48?style=for-the-badge&logo=vercel&logoColor=white)](https://bdy-company-10-jnt006wji-bdy4.vercel.app/)
+[![Explore Repos](https://img.shields.io/badge/Contribute-Browse_Repositories-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wvwt9I0J?tab=repositories)
 
 <br/><br/>
 
 <!-- Animated Wave Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:e11d48,55:5b21b6,100:0d1117&height=120&section=footer&animation=twinkling" width="100%" alt="Footer Wave" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:e11d48,55:5b21b6,100:0d1117&height=130&section=footer&animation=twinkling&text=Thanks%20for%20visiting%20%E2%9A%A1&fontSize=24&fontColor=ffffff&fontAlignY=72" width="100%" alt="Footer Wave" />
 
 </div>
