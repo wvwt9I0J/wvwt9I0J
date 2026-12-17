@@ -56,25 +56,25 @@
   <circle cx="24" cy="20" r="6" fill="#f43f5e"/>
   <circle cx="44" cy="20" r="6" fill="#f59e0b"/>
   <circle cx="64" cy="20" r="6" fill="#10b981"/>
-  <text x="430" y="24" text-anchor="middle" class="mono dim">ozgun@dk-tek: ~/github-hq (zsh)</text>
+  <text x="430" y="24" text-anchor="middle" class="mono dim">ozgun@bdy-software: ~/github-hq (zsh)</text>
 
   <!-- Live Online Badge -->
   <circle cx="764" cy="20" r="4.5" fill="#34d399" class="dotPulse"/>
   <text x="776" y="24" class="mono status">ONLINE</text>
 
   <!-- Terminal Body -->
-  <text x="26" y="68" class="mono prompt">ozgun@dk-tek</text>
-  <text x="132" y="68" class="mono dim">~$</text>
-  <text x="156" y="68" class="mono cmd">neofetch --developer --profile</text>
+  <text x="26" y="68" class="mono prompt">ozgun@bdy</text>
+  <text x="108" y="68" class="mono dim">~$</text>
+  <text x="132" y="68" class="mono cmd">neofetch --developer --profile</text>
 
-  <!-- Left Column ASCII Mini Emblem -->
-  <text x="30" y="102" class="mono" fill="#a78bfa" font-size="13" font-weight="700">   ██████╗ ██╗  ██╗</text>
-  <text x="30" y="120" class="mono" fill="#c084fc" font-size="13" font-weight="700">   ██╔══██╗██║ ██╔╝</text>
-  <text x="30" y="138" class="mono" fill="#e879f9" font-size="13" font-weight="700">   ██║  ██║█████╔╝ </text>
-  <text x="30" y="156" class="mono" fill="#f43f5e" font-size="13" font-weight="700">   ██║  ██║██╔═██╗ </text>
-  <text x="30" y="174" class="mono" fill="#fb7185" font-size="13" font-weight="700">   ██████╔╝██║  ██╗</text>
-  <text x="30" y="192" class="mono" fill="#38bdf8" font-size="13" font-weight="700">   ╚═════╝ ╚═╝  ╚═╝</text>
-  <text x="58" y="216" class="mono dim">DK TEK // IST</text>
+  <!-- Left Column ASCII Mini Emblem (BDY) -->
+  <text x="18" y="102" class="mono" fill="#a78bfa" font-size="11" font-weight="700"> ██████╗ ██████╗ ██╗   ██╗</text>
+  <text x="18" y="119" class="mono" fill="#c084fc" font-size="11" font-weight="700"> ██╔══██╗██╔══██╗╚██╗ ██╔╝</text>
+  <text x="18" y="136" class="mono" fill="#e879f9" font-size="11" font-weight="700"> ██████╔╝██║  ██║ ╚████╔╝ </text>
+  <text x="18" y="153" class="mono" fill="#f43f5e" font-size="11" font-weight="700"> ██╔══██╗██║  ██║  ╚██╔╝  </text>
+  <text x="18" y="170" class="mono" fill="#fb7185" font-size="11" font-weight="700"> ██████╔╝██████╔╝   ██║   </text>
+  <text x="18" y="187" class="mono" fill="#38bdf8" font-size="11" font-weight="700"> ╚═════╝ ╚═════╝    ╚═╝   </text>
+  <text x="44" y="214" class="mono dim">BDY SOFTWARE // IST</text>
 
   <!-- Vertical Separator -->
   <line x1="230" y1="86" x2="230" y2="224" stroke="#334155" stroke-width="1" stroke-dasharray="4 4"/>
@@ -82,7 +82,7 @@
   <!-- Right Column Info -->
   <text x="255" y="104" class="mono key">Developer   </text><text x="360" y="104" class="mono val">: Özgün Deniz Karan (he/him)</text>
   <text x="255" y="126" class="mono key">Role        </text><text x="360" y="126" class="mono val">: Software Developer • Full-Stack &amp; Embedded Systems</text>
-  <text x="255" y="148" class="mono key">Company     </text><text x="360" y="148" class="mono accent">: DK Tek</text>
+  <text x="255" y="148" class="mono key">Company     </text><text x="360" y="148" class="mono accent">: BDY Software Company</text>
   <text x="255" y="170" class="mono key">Location    </text><text x="360" y="170" class="mono val">: Istanbul, Turkey 🇹🇷</text>
   <text x="255" y="192" class="mono key">Focus       </text><text x="360" y="192" class="mono val">: Web Engineering, Networking, Computer Vision &amp; IoT</text>
   <text x="255" y="214" class="mono key">Old Account </text><text x="360" y="214" class="mono" fill="#fb7185" font-size="13.5" font-weight="600">: github.com/wvwt9I0Jgh  →  Migrated to wvwt9I0J</text>

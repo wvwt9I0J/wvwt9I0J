@@ -18,7 +18,7 @@
 
 <!-- Animated Typing SVG -->
 <a href="https://github.com/wvwt9I0J">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=F43F5E&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=75&lines=Hi%2C+I'm+%C3%96zg%C3%BCn+Deniz+Karan+%F0%9F%91%8B+from+Istanbul%2C+Turkey;Software+Developer+%E2%80%A2+Network+Enthusiast+%E2%80%A2+DK+Tek;Full-Stack+Web+%7C+Computer+Vision+%7C+Embedded+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=F43F5E&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=75&lines=Hi%2C+I'm+%C3%96zg%C3%BCn+Deniz+Karan+%F0%9F%91%8B+from+Istanbul%2C+Turkey;Software+Developer+%E2%80%A2+BDY+Software+Company;Full-Stack+Web+%7C+Computer+Vision+%7C+Embedded+Systems" alt="Typing SVG" />
 </a>
 
 </div>
@@ -39,17 +39,25 @@
   ██║   ██║ ███╔╝  ██║   ██║██║   ██║██║╚██╗██║    ██║  ██║██╔══╝  ██║╚██╗██║██║ ███╔╝  
   ╚██████╔╝███████╗╚██████╔╝╚██████╔╝██║ ╚████║    ██████╔╝███████╗██║ ╚████║██║███████╗
    ╚═════╝ ╚══════╝ ╚═════╝  ╚═════╝ ╚═╝  ╚═══╝    ╚═════╝ ╚══════╝╚═╝  ╚═══╝╚═╝╚══════╝
-       >> DK TEK  |  FULL-STACK  •  NETWORKING  •  EMBEDDED SYSTEMS  |  ISTANBUL <<
+     >> BDY SOFTWARE COMPANY  |  FULL-STACK  •  NETWORKING  •  EMBEDDED SYSTEMS  |  ISTANBUL <<
 ```
 
 ## 💫 About Me
 
-- 🔭 **Software Developer** at **DK Tek**, crafting full-stack web applications, computer vision tools, automation pipelines, and embedded solutions.
+- 🔭 **Software Developer** at **[BDY Software Company](https://bdy-company-10-jnt006wji-bdy4.vercel.app/)**, crafting full-stack web applications, computer vision tools, automation pipelines, and embedded solutions.
 - 🌐 Passionate about **network infrastructure (Cisco)**, **Linux/Windows environments**, and bridging software with hardware (**Arduino**).
 - 🧭 Previously active at **[github.com/wvwt9I0Jgh](https://github.com/wvwt9I0Jgh)** — all key projects have been migrated and upgraded here on **`wvwt9I0J`**.
 - 🌐 Website: **[bdy-company-10-jnt006wji-bdy4.vercel.app](https://bdy-company-10-jnt006wji-bdy4.vercel.app/)**
 - 📍 Based in **Istanbul, Turkey**
 - 📫 Reach me at **[atakan0909xxnxx@gmail.com](mailto:atakan0909xxnxx@gmail.com)**
+
+## 🤝 Partnerships, Support & Open-Source Collaboration
+
+At **BDY Software Company**, we are dedicated to building meaningful software products and contributing useful tools back to the developer community.
+
+- 💼 **Open to Investors & Strategic Partners:** We are actively exploring new opportunities and welcome conversations with angel investors, mentors, and partners who share our vision for scalable, high-impact software products. Feel free to reach out via email or visit our website to connect.
+- 💜 **Supporting Our Work:** Maintaining open-source tools, servers, and new experiments takes time and resources. If you find value in our projects and would like to support our continued development through sponsorship or a voluntary contribution, we deeply appreciate every gesture of support — never expected, always gratefully received.
+- 🧩 **Open-Source Contributors Welcome:** Our open-source repositories thrive on community ideas and collaboration. Whether you'd like to report an issue, suggest improvements, refine documentation, or submit a pull request, developers and designers of all experience levels are warmly invited to join in and build with us.
 
 <div align="center">
 
