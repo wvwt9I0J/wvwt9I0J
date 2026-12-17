@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 250" width="860" height="250">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0f19"/>
+      <stop offset="50%" stop-color="#121024"/>
+      <stop offset="100%" stop-color="#1a0b1e"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="50%" stop-color="#f43f5e"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#f43f5e" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="856" height="246" rx="14"/>
+    </clipPath>
+    <style>
+      .mono { font-family: 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, monospace; }
+      .prompt { fill: #f43f5e; font-size: 14px; font-weight: 700; }
+      .cmd { fill: #e2e8f0; font-size: 14px; }
+      .key { fill: #38bdf8; font-size: 13.5px; font-weight: 600; }
+      .val { fill: #f8fafc; font-size: 13.5px; }
+      .accent { fill: #a78bfa; font-size: 13.5px; font-weight: 600; }
+      .dim { fill: #64748b; font-size: 12px; }
+      .status { fill: #34d399; font-size: 12px; font-weight: 700; letter-spacing: 1px; }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; r: 4.5; }
+        50% { opacity: 0.4; r: 6; }
+      }
+      .cursor { animation: blink 1s step-end infinite; }
+      .dotPulse { animation: pulse 2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Main Card -->
+  <rect x="2" y="2" width="856" height="246" rx="14" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="2"/>
+
+  <!-- Subtle Animated Scanline -->
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="-40" width="860" height="40" fill="url(#scanGrad)">
+      <animate attributeName="y" from="-40" to="260" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Top Terminal Bar -->
+  <rect x="3" y="3" width="854" height="34" rx="13" fill="#0f172a" fill-opacity="0.85"/>
+  <line x1="3" y1="37" x2="857" y2="37" stroke="#334155" stroke-width="1"/>
+  <circle cx="24" cy="20" r="6" fill="#f43f5e"/>
+  <circle cx="44" cy="20" r="6" fill="#f59e0b"/>
+  <circle cx="64" cy="20" r="6" fill="#10b981"/>
+  <text x="430" y="24" text-anchor="middle" class="mono dim">ozgun@dk-tek: ~/github-hq (zsh)</text>
+
+  <!-- Live Online Badge -->
+  <circle cx="764" cy="20" r="4.5" fill="#34d399" class="dotPulse"/>
+  <text x="776" y="24" class="mono status">ONLINE</text>
+
+  <!-- Terminal Body -->
+  <text x="26" y="68" class="mono prompt">ozgun@dk-tek</text>
+  <text x="132" y="68" class="mono dim">~$</text>
+  <text x="156" y="68" class="mono cmd">neofetch --developer --profile</text>
+
+  <!-- Left Column ASCII Mini Emblem -->
+  <text x="30" y="102" class="mono" fill="#a78bfa" font-size="13" font-weight="700">   ██████╗ ██╗  ██╗</text>
+  <text x="30" y="120" class="mono" fill="#c084fc" font-size="13" font-weight="700">   ██╔══██╗██║ ██╔╝</text>
+  <text x="30" y="138" class="mono" fill="#e879f9" font-size="13" font-weight="700">   ██║  ██║█████╔╝ </text>
+  <text x="30" y="156" class="mono" fill="#f43f5e" font-size="13" font-weight="700">   ██║  ██║██╔═██╗ </text>
+  <text x="30" y="174" class="mono" fill="#fb7185" font-size="13" font-weight="700">   ██████╔╝██║  ██╗</text>
+  <text x="30" y="192" class="mono" fill="#38bdf8" font-size="13" font-weight="700">   ╚═════╝ ╚═╝  ╚═╝</text>
+  <text x="58" y="216" class="mono dim">DK TEK // IST</text>
+
+  <!-- Vertical Separator -->
+  <line x1="230" y1="86" x2="230" y2="224" stroke="#334155" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- Right Column Info -->
+  <text x="255" y="104" class="mono key">Developer   </text><text x="360" y="104" class="mono val">: Özgün Deniz Karan (he/him)</text>
+  <text x="255" y="126" class="mono key">Role        </text><text x="360" y="126" class="mono val">: Software Developer • Full-Stack &amp; Embedded Systems</text>
+  <text x="255" y="148" class="mono key">Company     </text><text x="360" y="148" class="mono accent">: DK Tek</text>
+  <text x="255" y="170" class="mono key">Location    </text><text x="360" y="170" class="mono val">: Istanbul, Turkey 🇹🇷</text>
+  <text x="255" y="192" class="mono key">Focus       </text><text x="360" y="192" class="mono val">: Web Engineering, Networking, Computer Vision &amp; IoT</text>
+  <text x="255" y="214" class="mono key">Old Account </text><text x="360" y="214" class="mono" fill="#fb7185" font-size="13.5" font-weight="600">: github.com/wvwt9I0Jgh  →  Migrated to wvwt9I0J</text>
+
+  <!-- Blinking Cursor -->
+  <rect x="782" y="202" width="9" height="15" fill="#f43f5e" class="cursor"/>
+</svg>
