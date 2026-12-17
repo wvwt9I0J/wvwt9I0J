@@ -158,19 +158,21 @@ My previous GitHub activity lives at **[github.com/wvwt9I0Jgh](https://github.co
 <div align="center">
 
 <!-- Live Overview & Top Languages across all Repositories -->
-<img src="https://github-readme-stats.vercel.app/api?username=wvwt9I0J&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&bg_color=0d1117&border_color=30363d&title_color=e6edf3&icon_color=58a6ff&text_color=8b949e" height="175" alt="Live GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wvwt9I0J&layout=compact&langs_count=8&theme=github_dark&bg_color=0d1117&border_color=30363d&title_color=e6edf3&text_color=8b949e" height="175" alt="Live Top Languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=wvwt9I0J&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&bg_color=0d1117&border_color=30363d&title_color=e6edf3&icon_color=58a6ff&text_color=8b949e" height="150" alt="Live GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wvwt9I0J&layout=compact&langs_count=8&theme=github_dark&bg_color=0d1117&border_color=30363d&title_color=e6edf3&text_color=8b949e" height="150" alt="Live Top Languages" />
 
 <br/><br/>
 
-<!-- Live Contribution Curve & Repository Breakdown -->
+<!-- Live Contribution Curve & Symmetrical 2x2 Repository Breakdown -->
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=wvwt9I0J&theme=github_dark" width="94%" alt="Live Profile Summary" />
 
 <br/><br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=wvwt9I0J&theme=github_dark&utcOffset=3" height="172" alt="Productive Time UTC+3" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=wvwt9I0J&theme=github_dark" height="172" alt="Repositories per Language" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=wvwt9I0J&theme=github_dark" height="172" alt="Most Committed Languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=wvwt9I0J&theme=github_dark&utcOffset=3" width="46%" alt="Productive Time UTC+3" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=wvwt9I0J&theme=github_dark" width="46%" alt="Repository Overview Stats" />
+<br/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=wvwt9I0J&theme=github_dark" width="46%" alt="Repositories per Language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=wvwt9I0J&theme=github_dark" width="46%" alt="Most Committed Languages" />
 
 <br/><br/>
 
