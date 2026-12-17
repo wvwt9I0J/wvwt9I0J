@@ -6,14 +6,11 @@
 <br/>
 
 <!-- Top Links Bar: Previous Account, Website, Socials & Views -->
-<a href="https://github.com/wvwt9I0Jgh">
-  <img src="https://img.shields.io/badge/Previous_GitHub-wvwt9I0Jgh-161b22?style=for-the-badge&logo=github&logoColor=e6edf3" alt="Previous GitHub Account" />
-</a>
 <a href="https://bdy-company-10-jnt006wji-bdy4.vercel.app/">
   <img src="https://img.shields.io/badge/Website-BDY_Software_Company-1f6feb?style=for-the-badge&logo=vercel&logoColor=ffffff" alt="BDY Software Company Website" />
 </a>
-<a href="https://www.instagram.com/dk.tek.00/?hl=tr">
-  <img src="https://img.shields.io/badge/Instagram-dk.tek.00-161b22?style=for-the-badge&logo=instagram&logoColor=e6edf3" alt="Instagram" />
+<a href="https://www.instagram.com/bdysoftwareco/">
+  <img src="https://img.shields.io/badge/Instagram-bdysoftwareco-161b22?style=for-the-badge&logo=instagram&logoColor=e6edf3" alt="Instagram" />
 </a>
 <a href="https://www.r10.net/profil/205864-null_dktek.html">
   <img src="https://img.shields.io/badge/R10.net-Profile-161b22?style=for-the-badge&logo=discourse&logoColor=e6edf3" alt="R10.net" />
@@ -25,7 +22,6 @@
 
 <br/><br/>
 
-> Previous GitHub account & older archive: **[github.com/wvwt9I0Jgh](https://github.com/wvwt9I0Jgh)**
 
 <!-- Live Animated 3D Rotating Wireframe Viewport -->
 <img src="./assets/bdy-wireframe-3d.gif" width="840" alt="BDY Software Company — 3D Viewport Animation" />
