@@ -47,6 +47,7 @@
 - 🔭 **Software Developer** at **DK Tek**, crafting full-stack web applications, computer vision tools, automation pipelines, and embedded solutions.
 - 🌐 Passionate about **network infrastructure (Cisco)**, **Linux/Windows environments**, and bridging software with hardware (**Arduino**).
 - 🧭 Previously active at **[github.com/wvwt9I0Jgh](https://github.com/wvwt9I0Jgh)** — all key projects have been migrated and upgraded here on **`wvwt9I0J`**.
+- 🌐 Website: **[bdy-company-10-jnt006wji-bdy4.vercel.app](https://bdy-company-10-jnt006wji-bdy4.vercel.app/)**
 - 📍 Based in **Istanbul, Turkey**
 - 📫 Reach me at **[atakan0909xxnxx@gmail.com](mailto:atakan0909xxnxx@gmail.com)**
 
@@ -55,7 +56,7 @@
 ### 🌐 Connect With Me
 
 [![Previous GitHub](https://img.shields.io/badge/Old_GitHub-wvwt9I0Jgh-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wvwt9I0Jgh)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/%C3%B6zg%C3%BCn-deniz-karan-8510a0369/)
+[![Website](https://img.shields.io/badge/Website-BDY_Company-7c3aed?style=for-the-badge&logo=vercel&logoColor=white)](https://bdy-company-10-jnt006wji-bdy4.vercel.app/)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/dk.tek.00/?hl=tr)
 [![R10.net](https://img.shields.io/badge/R10.net-1B2B34?style=for-the-badge&logo=discourse&logoColor=white)](https://www.r10.net/profil/205864-null_dktek.html)
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:atakan0909xxnxx@gmail.com)
